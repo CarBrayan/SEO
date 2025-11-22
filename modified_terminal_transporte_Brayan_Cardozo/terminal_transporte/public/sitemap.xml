@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap generado manualmente para el proyecto Terminal de Transporte.
+     Incluye las páginas principales del sistema para ayudar a los motores de búsqueda a
+     descubrir todas las rutas importantes del sitio. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>index.php</loc>
+        <priority>1.0</priority>
+    </url>
+    <url><loc>empresas.php</loc></url>
+    <url><loc>rutas.php</loc></url>
+    <url><loc>horarios.php</loc></url>
+    <url><loc>cotizar.php</loc></url>
+    <url><loc>comprar.php</loc></url>
+    <url><loc>registro.php</loc></url>
+    <url><loc>login.php</loc></url>
+    <url><loc>dashboard.php</loc></url>
+    <url><loc>usuarios.php</loc></url>
+    <url><loc>vehiculos.php</loc></url>
+    <url><loc>reportes.php</loc></url>
+    <url><loc>recibo.php</loc></url>
+</urlset>
